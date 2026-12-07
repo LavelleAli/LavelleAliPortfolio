@@ -23,7 +23,7 @@ const projects = [
   {
     title: "FieldLog",
     description: "An equipment-issue tracker for wind turbine maintenance crews, built with Next.js and TypeScript. Technicians log issues by priority, search and filter the board, and update each issue's status, while a dashboard counts what is open, in progress and resolved. Fully keyboard accessible, with a Lighthouse accessibility score of 100.",
-    tags: ["HTML5", "Tailwind", "TypeScript"],
+    tags: ["HTML5", "Tailwind", "TypeScript", "Next.js"],
     liveUrl: "https://field-log-ivory.vercel.app/",
     repoUrl: "https://github.com/LavelleAli/FieldLog.git",
     featured: true,
