@@ -21,13 +21,13 @@ const projects = [
     image: '/projects/SummaristImg.png'
   },
   {
-    title: "Netflix Clone",
-    description: "A Netflix-style streaming UI built with React and Vite. Users sign up or sign in with Firebase Authentication, browse rows of real movie data pulled from The Movie Database (TMDB), and click any title to watch its trailer.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://netflix-clone-lavelle-ali.vercel.app/",
-    repoUrl: "https://github.com/LavelleAli/Project004-Netflix-Clone.git",
+    title: "FieldLog",
+    description: "An equipment-issue tracker for wind turbine maintenance crews, built with Next.js and TypeScript. Technicians log issues by priority, search and filter the board, and update each issue's status, while a dashboard counts what is open, in progress and resolved. Fully keyboard accessible, with a Lighthouse accessibility score of 100.",
+    tags: ["HTML5", "Tailwind", "TypeScript"],
+    liveUrl: "https://field-log-ivory.vercel.app/",
+    repoUrl: "https://github.com/LavelleAli/FieldLog.git",
     featured: true,
-    image: '/projects/NetflixCloneImg.png'
+    image: '/projects/FieldLogImg.png'
   },
   {
     title: "Ultraverse NFT Marketplace",

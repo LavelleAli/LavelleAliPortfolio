@@ -48,7 +48,7 @@ const ProjectSliderAuto = () => {
             {projects.map((project,) => (
             <div
                 key={project.title}
-                className="keen-slider__slide flex items-center justify-center"
+                className={`keen-slider__slide flex items-center justify-center`}
             >
                 <div className="w-full h-full flex justify-center">
                 <ProjectCard project={project} />

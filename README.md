@@ -110,6 +110,27 @@ There are no automated tests yet. Before deploying, I run `npm run lint` and `np
 - **Touch screens use touch events.** Phones stop sending pointer events once a finger starts scrolling, so the cursor follower and 3D camera also listen for `touchstart` and `touchmove`.
 - **The About photo sets its own height.** Its frame used to force a square shape, which older iPhone Safari sized differently from other browsers, so the photo overflowed onto the text. The frame now takes its height from the photo.
 
+## How I built this
+
+I designed and built this site myself, one commit at a time: the GSAP animations (FadeIn, ScrollReveal, SplitText, HoverChars and the cursor chaser), the contact modal that sends through Formspree, the light/dark theme toggle, the About page audio player, the Keen sliders, and the three.js background with nebula particles and touch support.
+
+Later in the project I used Claude, an AI coding assistant, in two ways. Commits that include code Claude wrote are marked with a `Co-Authored-By: Claude` line in the history.
+
+**Claude wrote:**
+
+- Mobile layout fixes: the About page overflowing on small phones, the About photo overflowing its frame on iPhone, and the theme toggle covering text
+- Large-screen scaling for 1080p and 4K TVs, and making the scroll animations re-measure the page when its height changes
+- The responsive hero grid on the home page, and the text shadow and blurred panel that keep text readable over the 3D background
+- The alt text fix on the About photo, and this README
+
+**I wrote, with Claude explaining concepts and reviewing my code:**
+
+- Touch support for the cursor chaser and the 3D camera
+- The word-by-word mode for HoverChars
+- The Featured Projects grid with Load More, which replaced the carousel on the home page (the fade-in for new cards follows Claude's explanation)
+
+I reviewed and tested every AI-assisted change before merging it, and I can walk through any part of this code.
+
 ## Troubleshooting
 
 **`npm run dev` prints "Ready" and then exits, mentioning Turbopack and native bindings.** Next.js's compiler file is missing from `node_modules`, which can happen if a cleanup tool deletes it. Reinstall it:

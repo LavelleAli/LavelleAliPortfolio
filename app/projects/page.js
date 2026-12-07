@@ -12,7 +12,7 @@ const projectsPage = () => {
     <FadeIn>
       <section className="fade">
         <SectionHeading eyebrow="Work" title="Projects">
-          A collection of things I&apos;ve built.
+          A collection of projects I&apos;ve built.
         </SectionHeading>
 
         <ProjectSliderAuto />

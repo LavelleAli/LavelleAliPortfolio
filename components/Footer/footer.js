@@ -12,7 +12,7 @@ const footer = () => {
         <p>© {new Date().getFullYear()} Lavelle Ali</p>
         <div className="flex gap-6">
           <a
-            href="https://github.com/"
+            href="https://github.com/LavelleAli"
             className="flex flex-col items-center hover:text-skyblue transition-colors duration-500 gap-2"
             target="_blank"
             rel="noopener noreferrer"
@@ -21,7 +21,7 @@ const footer = () => {
             GitHub
           </a>
           <a
-            href="https://linkedin.com/"
+            href="https://www.linkedin.com/in/lavelle-ali-0a9783196"
             className="flex flex-col items-center hover:text-skyblue transition-colors duration-500 gap-2"
             target="_blank"
             rel="noopener noreferrer"
