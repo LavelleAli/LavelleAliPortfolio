@@ -60,8 +60,8 @@ const aboutPage = () => {
             </div>
 
             <AudioPlayer
-              src="/Meaztro.wav"
-              title="Mind over Matter"
+              src="/Star Walker.wav"
+              title="Star Walker"
               artist="Prod. by Lavelle Ali"
               loop
             />
