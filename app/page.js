@@ -142,9 +142,14 @@ const LandingPage = () => {
                 className="bg-surface border border-line rounded-xl p-6"
               >
                 <h3 className="font-mono text-sun mb-3">{skill.group}</h3>
-                <ul className="flex flex-col gap-1 text-muted">
-                  {skill.items.map((item) => (
-                    <li key={item}>{item}</li>
+                <ul className="flex flex-wrap gap-x-2 gap-y-1 text-muted ">
+                  {skill.items.map((item, i) => (
+                    <li key={item}>
+                      {item} 
+                      {i < skill.items.length - 1 && (
+                      <span aria-hidden="true" className="text-sun ml-2">·</span>
+                    )}  
+                    </li>
                   ))}
                 </ul>
               </div>
